@@ -3,58 +3,105 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B19,50:1B2440,100:6759A8&height=220&section=header&text=Heey&fontSize=48&fontColor=E5DFFF&fontAlignY=35&animation=fadeIn&desc=Exploring%20the%20frontiers%20of%20intelligence&descSize=17&descAlignY=55" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=transparent&height=120&text=Hey,%20I'm%20Ijlal.&fontSize=55&fontColor=B5B9E8&animation=fadeIn&fontAlignY=50" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=400&size=19&duration=3500&pause=1500&color=B5B9E8&center=true&vCenter=true&width=750&height=60&lines=Building+intelligent+systems.;Turning+curiosity+into+experiments.;Exploring+the+unknown+through+AI.;Always+learning.+Always+questioning." alt="Typing SVG"/>
-
-<br>
-
-<i>Somewhere between data, intelligence and the universe.</i>
+<sub>DATA SCIENCE & AI ENGINEERING</sub>
 
 <br><br>
 
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=19&duration=3000&pause=1000&color=B5B9E8&center=true&vCenter=true&width=750&lines=Exploring+the+frontiers+of+AI.;Machine+Learning+%26+Deep+Learning;LLMs+%7C+RAG+%7C+Agentic+AI;Research+%E2%86%92+Experiment+%E2%86%92+Engineer" alt="Typing SVG"/>
+
+<br>
+
 <a href="https://www.linkedin.com/in/ijlal-sellak">
-  <img src="https://img.shields.io/badge/LinkedIn-1B2440?style=for-the-badge&logo=linkedin&logoColor=B5B9E8"/>
+<img src="https://img.shields.io/badge/LinkedIn-1B2440?style=flat-square&logo=linkedin&logoColor=B5B9E8"/>
 </a>
 <a href="mailto:ijlalsellak@gmail.com">
-  <img src="https://img.shields.io/badge/Email-1B2440?style=for-the-badge&logo=gmail&logoColor=B5B9E8"/>
+<img src="https://img.shields.io/badge/Email-1B2440?style=flat-square&logo=gmail&logoColor=B5B9E8"/>
 </a>
-<img src="https://komarev.com/ghpvc/?username=ijlal-sellak&color=6759A8&style=for-the-badge&label=Visitors"/>
+<img src="https://komarev.com/ghpvc/?username=ijlal-sellak&color=6759A8&style=flat-square&label=Profile+Views"/>
 
 </div>
 
-<br>
+---
 
 <!-- ==================== ABOUT ==================== -->
 
 ## 01 / About Me
 
-> *Curiosity is the beginning of every discovery.*
+Data Science & AI engineering student interested in building intelligent systems, experimenting with machine learning architectures, and translating research into practical AI solutions.
 
-I am a Data Science & Artificial Intelligence engineering student interested in understanding, designing, and building intelligent systems.
+```python
+class Ijlal:
 
-My interests lie at the intersection of machine learning, scientific discovery, and real-world AI applications.
+    def __init__(self):
+        self.education = "Data Science & AI Engineering"
+        self.location = "Morocco"
 
-- Exploring ideas from research papers to working prototypes.
-- Building AI systems that learn, reason, and adapt.
-- Experimenting with Large Language Models and autonomous agents.
-- Interested in the intersection of artificial intelligence and astronomy.
-- Continuously learning, questioning, and experimenting.
+        self.interests = [
+            "Machine Learning",
+            "Generative AI",
+            "Natural Language Processing",
+            "Computer Vision",
+            "Scientific AI"
+        ]
+
+        self.current_focus = {
+            "LLMs": "Reasoning and evaluation",
+            "RAG": "Knowledge retrieval and grounding",
+            "Agents": "Autonomous AI systems",
+            "ML": "Robust and reliable models"
+        }
+
+    def workflow(self):
+        return [
+            "Research",
+            "Experiment",
+            "Evaluate",
+            "Engineer",
+            "Iterate"
+        ]
+```
 
 <br>
 
 <!-- ==================== RESEARCH ==================== -->
 
-## 02 / Research Interests
+## 02 / Technical Interests
+
+| Domain | Areas of Interest |
+| :--- | :--- |
+| **Machine Learning** | Supervised learning, ensemble methods, feature engineering, model optimization |
+| **Deep Learning** | CNNs, recurrent architectures, transformers, representation learning |
+| **Generative AI** | LLMs, prompt engineering, reasoning, model evaluation |
+| **Retrieval-Augmented Generation** | Embeddings, vector search, semantic retrieval, grounded generation |
+| **Agentic AI** | Tool calling, planning, autonomous workflows, multi-agent systems |
+| **Computer Vision** | Image classification, segmentation, adversarial robustness |
+| **Data Engineering** | Distributed processing, ETL, data warehouses, streaming |
+| **Scientific AI** | Time-series modelling, astronomical data analysis, exoplanet detection |
+
+<br>
+
+<!-- ==================== ENGINEERING ==================== -->
+
+## 03 / Engineering Workflow
 
 <div align="center">
 
-| Intelligence | Language & Reasoning | Perception & Systems |
-| :--- | :--- | :--- |
-| Machine Learning | Natural Language Processing | Computer Vision |
-| Deep Learning | Large Language Models | AI Agents |
-| Predictive Modelling | Retrieval-Augmented Generation | AI Deployment |
-| Applied AI Research | Generative AI | Scientific AI |
+```mermaid
+flowchart TD
+    A[Problem Definition] --> B[Data Collection]
+    B --> C[Data Processing]
+    C --> D[Feature Engineering]
+    D --> E[Model Development]
+    E --> F[Training and Optimization]
+    F --> G[Evaluation]
+    G --> H[Deployment]
+    G -. Iteration .-> E
+
+    classDef cosmic fill:#1B2440,stroke:#6759A8,color:#E5DFFF
+    class A,B,C,D,E,F,G,H cosmic
+```
 
 </div>
 
@@ -62,7 +109,7 @@ My interests lie at the intersection of machine learning, scientific discovery, 
 
 <!-- ==================== PROJECTS ==================== -->
 
-## 03 / Selected Experiments
+## 04 / Selected Projects
 
 <table>
 <tr>
@@ -72,22 +119,34 @@ My interests lie at the intersection of machine learning, scientific discovery, 
 
 **Autonomous Astronomy Agent**
 
-An AI-powered system exploring exoplanet detection through astronomical data and machine learning.
+Machine learning and autonomous AI for detecting exoplanet transit signals from astronomical observations.
 
-`Scientific AI` `Machine Learning` `Astronomy`
+- TESS astronomical data
+- Transit signal analysis
+- Autonomous agent workflows
+- AUC: 0.971
+- F1-score: 0.905
+
+`Python` `ML` `Agentic AI` `Astronomy`
 
 </td>
 <td width="50%" valign="top">
 
 ### FOOTMIND-AI
 
-**Sports Intelligence**
+**Football Intelligence**
 
-A machine learning approach to football analytics and expected goals prediction.
+Expected goals prediction using machine learning and football event data.
 
-`Machine Learning` `Sports Analytics` `xG`
+- Feature engineering
+- Group-based cross-validation
+- Gradient Boosting
+- Test R²: 0.721
+- Test RMSE: 0.089
 
-<a href="https://github.com/ijlal-sellak/footmind-ai">Explore repository →</a>
+`Python` `Scikit-learn` `Sports Analytics`
+
+<a href="https://github.com/ijlal-sellak/footmind-ai">View repository →</a>
 
 </td>
 </tr>
@@ -97,9 +156,14 @@ A machine learning approach to football analytics and expected goals prediction.
 
 ### Corporate Credit Scoring
 
-**Financial Intelligence**
+**Financial AI System**
 
 Combining predictive credit risk modelling with retrieval-augmented generation for financial analysis.
+
+- Financial feature engineering
+- Credit risk prediction
+- Semantic retrieval
+- LLM-assisted analysis
 
 `Machine Learning` `RAG` `LLMs`
 
@@ -110,7 +174,12 @@ Combining predictive credit risk modelling with retrieval-augmented generation f
 
 **Spatiotemporal Intelligence**
 
-Deep learning approaches for forecasting urban traffic patterns using time-series data.
+Deep learning for traffic forecasting using the METR-LA dataset.
+
+- Time-series preprocessing
+- Recurrent neural networks
+- Architecture comparison
+- GRU MAE: 3.995 mph
 
 `PyTorch` `GRU` `Time Series`
 
@@ -122,22 +191,67 @@ Deep learning approaches for forecasting urban traffic patterns using time-serie
 
 ### Global Supply Chain Disruption
 
-**Big Data Intelligence**
+**Distributed Data Intelligence**
 
-A distributed data processing architecture for analysing supply chain disruptions.
+A Big Data architecture for processing and analysing supply chain disruption events.
 
-`Spark` `Kafka` `HDFS`
+- Distributed data storage
+- Data streaming
+- Large-scale processing
+- Analytical data pipelines
+
+`Spark` `Kafka` `HDFS` `PostgreSQL`
 
 </td>
 <td width="50%" valign="top">
 
 ### Moroccan Talent Intelligence
 
-**Data & Business Intelligence**
+**Business Intelligence & Analytics**
 
-A data warehouse and analytical platform for exploring football player performance and market valuation.
+A dimensional data warehouse for analysing football player performance and market valuation.
 
-`SQL Server` `Power BI` `Data Warehouse`
+- ETL and staging
+- Fact constellation modelling
+- SQL Server data warehouse
+- Power BI analytics
+
+`SQL Server` `KNIME` `Power BI`
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### Adversarial Malware Classification
+
+**Robust Machine Learning**
+
+Investigating the robustness of CNN-based malware classification against adversarial perturbations.
+
+- CNN classification
+- FGSM and PGD evaluation
+- Adversarial training
+- Model robustness analysis
+
+`Deep Learning` `CNN` `AI Security`
+
+</td>
+<td width="50%" valign="top">
+
+### MS Lesion Segmentation
+
+**Medical Computer Vision**
+
+Exploring deep learning for multiple sclerosis lesion analysis using MRI data.
+
+- Medical image preprocessing
+- Image segmentation
+- Model evaluation
+- Experimental analysis
+
+`Computer Vision` `Deep Learning` `MRI`
 
 </td>
 </tr>
@@ -146,7 +260,7 @@ A data warehouse and analytical platform for exploring football player performan
 <div align="center">
 
 <a href="https://github.com/ijlal-sellak?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore_All_Repositories-1B2440?style=for-the-badge&logo=github&logoColor=B5B9E8"/>
+<img src="https://img.shields.io/badge/Explore_Repositories-1B2440?style=for-the-badge&logo=github&logoColor=B5B9E8"/>
 </a>
 
 </div>
@@ -155,32 +269,42 @@ A data warehouse and analytical platform for exploring football player performan
 
 <!-- ==================== TECH STACK ==================== -->
 
-## 04 / Technical Universe
+## 05 / Technical Stack
 
 <div align="center">
 
-#### Languages
+#### Programming & Query Languages
 
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python&theme=dark"/>
+
+<img src="https://img.shields.io/badge/SQL-1B2440?style=for-the-badge&logo=postgresql&logoColor=B5B9E8"/>
 
 <br>
 
-#### Artificial Intelligence & Machine Learning
+#### Machine Learning & Deep Learning
 
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark"/>
 
 <br>
 
-<img src="https://img.shields.io/badge/Hugging_Face-1B2440?style=flat-square&logo=huggingface&logoColor=B5B9E8"/>
-<img src="https://img.shields.io/badge/FAISS-1B2440?style=flat-square&logoColor=B5B9E8"/>
-<img src="https://img.shields.io/badge/LLMs-1B2440?style=flat-square&logoColor=B5B9E8"/>
-<img src="https://img.shields.io/badge/RAG-1B2440?style=flat-square&logoColor=B5B9E8"/>
+<img src="https://img.shields.io/badge/NumPy-1B2440?style=flat-square&logo=numpy&logoColor=B5B9E8"/>
+<img src="https://img.shields.io/badge/Pandas-1B2440?style=flat-square&logo=pandas&logoColor=B5B9E8"/>
+<img src="https://img.shields.io/badge/Jupyter-1B2440?style=flat-square&logo=jupyter&logoColor=B5B9E8"/>
 
 <br>
 
-#### Data Engineering & Databases
+#### Generative AI & Retrieval
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,kafka&theme=dark"/>
+<img src="https://img.shields.io/badge/LLMs-1B2440?style=for-the-badge&logoColor=B5B9E8"/>
+<img src="https://img.shields.io/badge/FAISS-1B2440?style=for-the-badge&logoColor=B5B9E8"/>
+<img src="https://img.shields.io/badge/RAG-1B2440?style=for-the-badge&logoColor=B5B9E8"/>
+<img src="https://img.shields.io/badge/AI_Agents-1B2440?style=for-the-badge&logoColor=B5B9E8"/>
+
+<br>
+
+#### Data Engineering & Business Intelligence
+
+<img src="https://skillicons.dev/icons?i=postgres,kafka&theme=dark"/>
 
 <br>
 
@@ -191,84 +315,87 @@ A data warehouse and analytical platform for exploring football player performan
 
 <br>
 
-#### Development & Deployment
+#### Software Engineering & Deployment
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,fastapi,flask,azure,linux,vscode&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=git,github,docker,fastapi,flask,azure,vscode&theme=dark"/>
 
-<br><br>
+<br>
 
 <img src="https://img.shields.io/badge/Streamlit-1B2440?style=flat-square&logo=streamlit&logoColor=B5B9E8"/>
-<img src="https://img.shields.io/badge/Jupyter-1B2440?style=flat-square&logo=jupyter&logoColor=B5B9E8"/>
 <img src="https://img.shields.io/badge/Azure_AI_Foundry-1B2440?style=flat-square&logoColor=B5B9E8"/>
 
 </div>
 
 <br>
 
+<!-- ==================== CURRENT EXPLORATIONS ==================== -->
+
+## 06 / Currently Exploring
+
+```yaml
+research:
+  - LLM reasoning and evaluation
+  - Retrieval optimization
+  - Autonomous AI agents
+  - Scientific machine learning
+
+engineering:
+  - End-to-end AI pipelines
+  - Model deployment
+  - Reproducible experiments
+  - Scalable data architectures
+
+evaluation:
+  - Model reliability
+  - Generalization
+  - Robustness
+  - Grounded generation
+```
+
+<br>
+
 <!-- ==================== GITHUB ACTIVITY ==================== -->
 
-## 05 / Digital Footprint
+## 07 / GitHub Activity
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=ijlal-sellak&hide_border=true&background=080B19&ring=6759A8&fire=B5B9E8&currStreakLabel=B5B9E8&sideLabels=B5B9E8&currStreakNum=E5DFFF&sideNums=E5DFFF&dates=8589AD&stroke=30364D" width="70%" alt="GitHub Streak"/>
+<img src="https://streak-stats.demolab.com?user=ijlal-sellak&hide_border=true&background=080B19&ring=6759A8&fire=B5B9E8&currStreakLabel=B5B9E8&sideLabels=B5B9E8&currStreakNum=E5DFFF&sideNums=E5DFFF&dates=8589AD&stroke=30364D" width="70%"/>
 
 <br><br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ijlal-sellak&bg_color=080B19&color=B5B9E8&line=6759A8&point=E5DFFF&area=true&area_color=1B2440&hide_border=true&custom_title=Contribution%20Constellation" width="95%" alt="Contribution Graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ijlal-sellak&bg_color=080B19&color=B5B9E8&line=6759A8&point=E5DFFF&area=true&area_color=1B2440&hide_border=true&custom_title=Contribution%20Activity" width="95%"/>
 
 </div>
 
 <br>
 
-<!-- ==================== PHILOSOPHY ==================== -->
+<!-- ==================== CONTACT ==================== -->
 
-## 06 / A Thought to Keep
-
-<div align="center">
-
-<br>
-
-<i>"Somewhere, something incredible is waiting to be known."</i>
-
-<br><br>
-
-<sub>Stay curious. Keep exploring. Never stop learning.</sub>
-
-<br><br>
-
-</div>
-
-<!-- ==================== CONNECT ==================== -->
-
-## 07 / Let's Connect
+## 08 / Connect
 
 <div align="center">
 
-Open to conversations about Artificial Intelligence, research, scientific discovery, and innovative projects.
+Open to AI research, technical collaborations, and engineering opportunities.
 
 <br><br>
 
 <a href="https://www.linkedin.com/in/ijlal-sellak">
-  <img src="https://img.shields.io/badge/LinkedIn-6759A8?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-6759A8?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="mailto:ijlalsellak@gmail.com">
-  <img src="https://img.shields.io/badge/Email-6759A8?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-6759A8?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://github.com/ijlal-sellak">
-  <img src="https://img.shields.io/badge/GitHub-6759A8?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-6759A8?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br><br>
 
-<i>The universe is vast. So is what we have yet to learn.</i>
+<sub>Research · Engineering · Artificial Intelligence</sub>
 
-<br>
-
-<sub>Made with curiosity & a little stardust ✦</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B19,50:1B2440,100:6759A8&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080B19,50:1B2440,100:6759A8&height=6&section=footer" width="100%"/>
 
 </div>
