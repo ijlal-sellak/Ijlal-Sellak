@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B19,50:1B2440,100:6759A8&height=220&section=header&text=IJLAL%20SELLAK&fontSize=48&fontColor=E5DFFF&fontAlignY=35&animation=fadeIn&desc=Exploring%20the%20frontiers%20of%20intelligence&descSize=17&descAlignY=55" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B19,50:1B2440,100:6759A8&height=220&section=header&text=Heey&fontSize=48&fontColor=E5DFFF&fontAlignY=35&animation=fadeIn&desc=Exploring%20the%20frontiers%20of%20intelligence&descSize=17&descAlignY=55" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=400&size=19&duration=3500&pause=1500&color=B5B9E8&center=true&vCenter=true&width=750&height=60&lines=Building+intelligent+systems.;Turning+curiosity+into+experiments.;Exploring+the+unknown+through+AI.;Always+learning.+Always+questioning." alt="Typing SVG"/>
 
